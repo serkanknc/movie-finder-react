@@ -1,0 +1,58 @@
+.movie-detail-container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    gap: 2rem;
+}
+
+.movie-detail-poster {
+    width: 300px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.movie-detail-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.movie-detail-info h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #222;
+}
+
+.movie-detail-info p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.movie-detail-info .plot {
+    margin-top: 16px;
+    font-style: italic;
+    color: #333;
+}
+
+.back-button {
+    background-color: #f0f2f5;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: #e0e0e0;
+    transform: translateX(-2px);
+}
